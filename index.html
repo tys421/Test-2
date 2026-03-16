@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fukuoka Trip 2024</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&display=swap');
+        body { font-family: 'Noto Sans TC', sans-serif; background-color: #F8F9FA; color: #333; }
+        .tab-content { display: none; }
+        .tab-content.active { display: block; }
+        .glass-card { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(10px); border-radius: 16px; border: 1px solid rgba(255,255,255,0.3); }
+        .tag-food { background: #FFE4E1; color: #D0312D; font-size: 12px; padding: 2px 8px; border-radius: 12px; font-weight: bold; }
+        .tag-must { background: #E0F2F1; color: #00796B; font-size: 12px; padding: 2px 8px; border-radius: 12px; font-weight: bold; }
+        .nav-btn { background: #333; color: white; padding: 6px 12px; border-radius: 8px; font-size: 14px; display: inline-flex; align-items: center; }
+    </style>
+</head>
+<body class="pb-20">
+
+    <!-- Header -->
+    <header class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-gray-100 p-4">
+        <div class="flex justify-between items-center">
+            <h1 class="text-xl font-bold tracking-tight text-gray-800">FUKUOKA <span class="text-sm font-light text-gray-400">04/18 - 04/22</span></h1>
+            <div class="text-right">
+                <span class="text-xs text-gray-500 italic">Air Asia ✈️</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="p-4 space-y-6">
+        
+        <!-- Day 1 -->
+        <section class="space-y-4">
+            <div class="flex items-end justify-between">
+                <h2 class="text-2xl font-bold text-gray-700">Day 1 <span class="text-sm font-normal text-gray-400">4/18 (Thu)</span></h2>
+                <div class="text-sm text-blue-500"><i class="fas fa-cloud-sun"></i> 18°C / 12°C</div>
+            </div>
+
+            <!-- Card: Flight -->
+            <div class="glass-card p-4 shadow-sm border-l-4 border-blue-400">
+                <div class="flex justify-between items-start mb-2">
+                    <span class="text-xs font-bold text-blue-500 uppercase">Flight</span>
+                    <span class="text-xs text-gray-400">TPE T1 ✈️ FUK</span>
+                </div>
+                <div class="flex justify-between">
+                    <div>
+                        <div class="text-lg font-bold">12:00 - 15:20</div>
+                        <div class="text-sm text-gray-500">Air Asia Z2123</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card: Dinner -->
+            <div class="glass-card p-4 shadow-sm border-l-4 border-orange-400">
+                <div class="flex justify-between items-start mb-2">
+                    <span class="text-xs font-bold text-orange-500 uppercase">Restaurant</span>
+                    <span class="tag-food italic">推薦：上等牛舌、黑毛和牛</span>
+                </div>
+                <h3 class="font-bold text-lg">18:00 晚餐 NIKUICHI 燒肉</h3>
+                <p class="text-sm text-gray-500 mb-3">高 CP 值和牛燒肉，建議提早預約</p>
+                <a href="https://maps.app.goo.gl/z41SMRjdk13QtKQPA" class="nav-btn"><i class="fas fa-location-arrow mr-2"></i>導航至餐廳</a>
+            </div>
+            
+            <!-- Card: Grocery -->
+            <div class="glass-card p-4 shadow-sm border-l-4 border-green-400">
+                <div class="flex justify-between items-start mb-2">
+                    <span class="text-xs font-bold text-green-500 uppercase">Shopping</span>
+                    <span class="tag-must">必買：福岡草莓、熟食炸物</span>
+                </div>
+                <h3 class="font-bold text-lg">Lopia 超市 (博多友都八喜)</h3>
+                <p class="text-sm text-gray-500 mb-3">營業至 21:00，適合採買零食伴手禮</p>
+                <a href="https://maps.app.goo.gl/wNBPCvzHRzKnyiPaA" class="nav-btn"><i class="fas fa-location-arrow mr-2"></i>導航</a>
+            </div>
+        </section>
+
+        <!-- 其他天數以此類推，這裡演示精簡排版 -->
+        <!-- Day 2 Highlight -->
+        <section class="space-y-4 mt-8">
+            <h2 class="text-2xl font-bold text-gray-700">Day 2 <span class="text-sm font-normal text-gray-400">4/19 (Fri)</span></h2>
+            <div class="glass-card p-4 shadow-sm border-l-4 border-purple-400">
+                <div class="flex justify-between items-start mb-2">
+                    <span class="text-xs font-bold text-purple-500 uppercase">Transport</span>
+                </div>
+                <h3 class="font-bold">09:12 太宰府 Liner 巴士</h3>
+                <p class="text-sm text-gray-500 mb-2">博多轉運站 1F 11號月台</p>
+                <span class="tag-must italic">必吃：梅枝餅、合格拉麵</span>
+            </div>
+        </section>
+
+        <!-- Dashboard Section -->
+        <section id="info" class="mt-10 pt-10 border-t border-gray-200">
+            <h2 class="text-xl font-bold mb-4 italic">Trip Dashboard 📁</h2>
+            <div class="grid grid-cols-2 gap-3">
+                <div class="glass-card p-4">
+                    <div class="text-xs text-gray-400 mb-1">Accommodation</div>
+                    <div class="text-sm font-bold leading-tight text-gray-600">Prince Smart Inn Hakata</div>
+                    <a href="https://maps.app.goo.gl/PrE7G2WvH1pX9p5o8" class="text-xs text-blue-500 mt-2 block underline">查看地圖</a>
+                </div>
+                <div class="glass-card p-4 text-red-500">
+                    <div class="text-xs text-gray-400 mb-1">Emergency</div>
+                    <div class="text-sm font-bold italic underline">110 (警察)</div>
+                    <div class="text-sm font-bold italic underline">119 (急救)</div>
+                </div>
+            </div>
+            
+            <!-- Budget -->
+            <div class="glass-card p-4 mt-3">
+                <div class="text-xs text-gray-400 mb-2 font-bold">預算/記帳錄 (單位: JPY)</div>
+                <div class="space-y-1 text-sm border-b pb-2 mb-2">
+                    <div class="flex justify-between"><span>住宿 (已付)</span><span class="text-gray-400">¥0</span></div>
+                    <div class="flex justify-between"><span>餐費預估</span><span>¥40,000</span></div>
+                    <div class="flex justify-between"><span>交通預估</span><span>¥10,000</span></div>
+                </div>
+                <div class="flex justify-between font-bold text-gray-700"><span>總計</span><span>¥50,000</span></div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Bottom Nav -->
+    <nav class="fixed bottom-0 left-0 right-0 bg-white/95 border-t border-gray-100 flex justify-around p-3 text-gray-400">
+        <div class="flex flex-col items-center text-gray-800"><i class="fas fa-calendar-day"></i><span class="text-[10px]">Itinerary</span></div>
+        <div class="flex flex-col items-center"><i class="fas fa-map-marked-alt"></i><span class="text-[10px]">Map</span></div>
+        <div class="flex flex-col items-center"><i class="fas fa-wallet"></i><span class="text-[10px]">Expenses</span></div>
+        <div class="flex flex-col items-center"><i class="fas fa-info-circle"></i><span class="text-[10px]">Info</span></div>
+    </nav>
+
+</body>
+</html>
